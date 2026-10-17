@@ -1,1 +1,29 @@
-Welcome to the fpv-radio-map wiki!
+# FPV Radio Map documentation
+
+FPV Radio Map answers one question before you fly: will the control and video link reach the target, and if not, why?
+
+This folder is the project's documentation. It is reviewed in pull requests like code, and every change on `main` is published to the [wiki](https://github.com/Rufics/fpv-radio-map/wiki) automatically. Edit the files here, not the wiki pages.
+
+## Using it
+
+- [Glossary](Glossary): the radio terms the app uses, in plain words.
+- [FAQ](FAQ): questions that come up again and again.
+- [Field reports](Field-reports): flights that were compared with a prediction.
+
+## Running it
+
+- [Quick start](https://github.com/Rufics/fpv-radio-map/blob/main/README.md#quick-start)
+- [Deployment](Deploying-FPV-Radio-Map)
+- [Building map data](Building-map-data-rfmap-tiles-builder)
+
+## Extending it
+
+- [Writing a module](Writing-an-rfmap-module)
+- [HTTP API (OpenAPI)](https://github.com/Rufics/fpv-radio-map/blob/main/docs/api/openapi.yaml)
+- [Contributing](https://github.com/Rufics/fpv-radio-map/blob/main/CONTRIBUTING.md)
+
+## Where to ask
+
+- Questions and ideas: [Discussions](https://github.com/Rufics/fpv-radio-map/discussions).
+- Bugs and wrong equipment data: [Issues](https://github.com/Rufics/fpv-radio-map/issues/new/choose).
+- Security problems: [report privately](https://github.com/Rufics/fpv-radio-map/security/advisories/new).
