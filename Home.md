@@ -22,6 +22,7 @@ This folder is the project's documentation. It is reviewed in pull requests like
 - [Writing a module](Writing-an-rfmap-module)
 - [HTTP API (OpenAPI)](https://github.com/Rufics/fpv-radio-map/blob/main/docs/api/openapi.yaml)
 - [Contributing](https://github.com/Rufics/fpv-radio-map/blob/main/CONTRIBUTING.md)
+- [Repository settings](Repository-settings-for-maintainers): the GitHub settings the CI and the review rules rely on.
 
 ## Where to ask
 
