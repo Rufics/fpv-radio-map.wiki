@@ -13,6 +13,7 @@ This folder is the project's documentation. It is reviewed in pull requests like
 ## Running it
 
 - [Quick start](https://github.com/Rufics/fpv-radio-map/blob/main/README.md#quick-start)
+- [Production server, step by step](Production-server-step-by-step)
 - [Deployment](Deploying-FPV-Radio-Map)
 - [Building map data](Building-map-data-rfmap-tiles-builder)
 
