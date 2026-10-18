@@ -15,5 +15,6 @@
 **Extending it**
 
 - [Writing a module](Writing-an-rfmap-module)
+- [Fuzz testing](Fuzz-testing)
 - [Contributing](https://github.com/Rufics/fpv-radio-map/blob/main/CONTRIBUTING.md)
 - [Repository settings](Repository-settings-for-maintainers)
