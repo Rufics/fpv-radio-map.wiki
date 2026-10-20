@@ -11,6 +11,8 @@
 - [Production server, step by step](Production-server-step-by-step)
 - [Deployment](Deploying-FPV-Radio-Map)
 - [Building map data](Building-map-data-rfmap-tiles-builder)
+- [How map layers reach the browser](How-map-layers-reach-the-browser)
+- [How the tiles builder generates map data](How-the-tiles-builder-generates-map-data)
 
 **Extending it**
 
