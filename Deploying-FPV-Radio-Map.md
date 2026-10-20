@@ -57,7 +57,12 @@ docker compose logs -f rfmap-server
 ```
 
 At start the server applies the SQL migrations in `/usr/share/rfmap/sql` (once, under an
-advisory lock) and seeds the radio profiles from `data/library/radio-profiles/seed.json` once.
+advisory lock) and seeds the reference library once from `data/library/<kind>/seed.json` (radio
+profiles, antennas, batteries and drones; see the README next to each file:
+[radio profiles](https://github.com/Rufics/fpv-radio-map/blob/main/data/library/radio-profiles/README.md),
+[antennas](https://github.com/Rufics/fpv-radio-map/blob/main/data/library/antennas/README.md),
+[batteries](https://github.com/Rufics/fpv-radio-map/blob/main/data/library/batteries/README.md),
+[drones](https://github.com/Rufics/fpv-radio-map/blob/main/data/library/drones/README.md)).
 Seeded entries stay `verified: false` until the admin reviews them. Check that it is up:
 
 ```sh
