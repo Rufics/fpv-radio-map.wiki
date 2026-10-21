@@ -13,6 +13,7 @@
 - [Building map data](Building-map-data-rfmap-tiles-builder)
 - [How map layers reach the browser](How-map-layers-reach-the-browser)
 - [How the tiles builder generates map data](How-the-tiles-builder-generates-map-data)
+- [How the weather forecast reaches the pilot](How-the-weather-forecast-reaches-the-pilot)
 
 **Extending it**
 
