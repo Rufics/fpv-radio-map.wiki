@@ -24,6 +24,8 @@ This folder is the project's documentation. It is reviewed in pull requests like
 
 - [Writing a module](Writing-an-rfmap-module)
 - [HTTP API (OpenAPI)](https://github.com/Rufics/fpv-radio-map/blob/main/docs/api/openapi.yaml)
+- [Database migrations](Database-migrations): how the schema and the data move to a new version, and how
+  to write a migration.
 - [Fuzz testing](Fuzz-testing): how the C++ input parsers are fuzzed.
 - [SonarQube Cloud](SonarQube-Cloud): what the static analysis covers and how it is set up.
 - [Contributing](https://github.com/Rufics/fpv-radio-map/blob/main/CONTRIBUTING.md)
