@@ -19,7 +19,9 @@
 **Extending it**
 
 - [Writing a module](Writing-an-rfmap-module)
+- [HTTP API (OpenAPI)](https://github.com/Rufics/fpv-radio-map/blob/main/docs/api/openapi.yaml)
 - [Database migrations](Database-migrations)
 - [Fuzz testing](Fuzz-testing)
+- [SonarQube Cloud](SonarQube-Cloud)
 - [Contributing](https://github.com/Rufics/fpv-radio-map/blob/main/CONTRIBUTING.md)
 - [Repository settings](Repository-settings-for-maintainers)

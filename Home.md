@@ -29,6 +29,8 @@ This folder is the project's documentation. It is reviewed in pull requests like
   to write a migration.
 - [Fuzz testing](Fuzz-testing): how the C++ input parsers are fuzzed.
 - [SonarQube Cloud](SonarQube-Cloud): what the static analysis covers and how it is set up.
+- [Performance and load tests](https://github.com/Rufics/fpv-radio-map/blob/main/tools/perf/README.md): the perf toolchain for the C++ code and
+  the fixed terrain dataset for load tests.
 - [Contributing](https://github.com/Rufics/fpv-radio-map/blob/main/CONTRIBUTING.md)
 - [Repository settings](Repository-settings-for-maintainers): the GitHub settings the CI and the review rules rely on.
 
