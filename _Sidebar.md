@@ -4,6 +4,7 @@
 
 - [Glossary](Glossary)
 - [FAQ](FAQ)
+- [Command-line client](Command-line-client-rfmap)
 - [Field reports](Field-reports)
 
 **Running it**

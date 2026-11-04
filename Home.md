@@ -8,6 +8,7 @@ This folder is the project's documentation. It is reviewed in pull requests like
 
 - [Glossary](Glossary): the radio terms the app uses, in plain words.
 - [FAQ](FAQ): questions that come up again and again.
+- [Command-line client](Command-line-client-rfmap): calculations and data from the server for scripts, CI and other services.
 - [Field reports](Field-reports): flights that were compared with a prediction.
 
 ## Running it
